@@ -1,1 +1,1 @@
-![Arab Image Foundation](./logo-en.gif)                             ![Arab Image Foundation](./logo-ar.gif)
+[[logo-en.gif|align=left]]                            [[logo-ar.gif|align=right]]
