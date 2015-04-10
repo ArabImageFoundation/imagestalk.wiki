@@ -1,10 +1,3 @@
-The following document aims to establish a base for the collaboration between  
-"Fondation Arabe Pour l'Image" (hereinafter referred to as "FAI") and Yelostudio.
-The document roughs up:
- 
- - Requirements
- - Technical vocabulary (to help establish a few bases for future discussions)
-
 ## Scope
 The project aims to develop a database solution for FAI. The goal of the project is twofolds:
 

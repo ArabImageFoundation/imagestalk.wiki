@@ -1,4 +1,7 @@
-# Research & Outline
+# [Research & Outline](./Research-&-Outline)
 
- - [Agreement](./agreement)
- - [Planning](./planning)
+ - [Agreement](./Agreement)
+ - [Planning](./Planning)a
+ - [Technologies Considered](./Technologies-Considered)
+ - [Vocabulary & Quick Definitions](./Vocabulary-&-Quick-Definitions)
+ - [Documentation & References](./Documentation-&-References)
