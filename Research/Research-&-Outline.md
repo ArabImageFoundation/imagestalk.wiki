@@ -7,7 +7,7 @@ The document roughs up:
 ### Planning
 
  - [Agreement](./Agreement)
- - [Planning](./Planning)a
+ - [Planning](./Planning)
 
 ### Vocabulary
 
