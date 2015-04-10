@@ -1,5 +1,3 @@
-# Technologies Considered
-
 ## Database systems
 
   - [Neo4j](http://neo4j.com/)

@@ -1,5 +1,3 @@
-# Planning
-
 ## Timeline
 Information and study is yet lacking to define anything.  
 There is a two-weeks to one month period during which the requirements of the projects will be studied. At the end of this study period, a document will be produced, detailing the technologies and milestones of the project.  

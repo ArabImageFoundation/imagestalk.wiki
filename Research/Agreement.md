@@ -1,5 +1,3 @@
-# Agreement
-
 The following document aims to establish a base for the collaboration between  
 "Fondation Arabe Pour l'Image" (hereinafter referred to as "FAI") and Yelostudio.
 The document roughs up:

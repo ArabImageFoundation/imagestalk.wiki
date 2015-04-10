@@ -1,5 +1,3 @@
-# Annex 1 - Vocabulary and Quick Definitions
-
 ## Databases
 
 Before going forward, it might be good to define a few words to make the following easier to understand:
